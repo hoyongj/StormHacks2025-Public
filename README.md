@@ -5,7 +5,7 @@
 Pathfinder is a collaborative travel planner built for **StormHacks 2025**. Describe the vibe of your day, personalize stops with an AI travel coach, and visualize the whole route in one polished interface powered by Google Maps and Gemini.
 
 ## Quick Links
-- 🌐 **Live demo:** [Website](http://hoyongj.github.io/StormHacks2025) (frontend mock mode)
+- 🌐 **Live demo:** [Website](http://hoyongj.github.io/StormHacks2025-Public) (frontend mock mode)
 
 ## Why Pathfinder?
 - 🧭 **AI-guided itineraries** — Gemini suggests, adds, renames, or reorders stops on demand.
